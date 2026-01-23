@@ -28,11 +28,21 @@ O pipeline de CD é responsável por:
 - Gerar a versão estática da aplicação (`next build` com exportação)
 - Publicar automaticamente o resultado no GitHub Pages
 
-O deploy ocorre apenas após alterações aprovadas na branch `main`.
+O deploy ocorre apenas quando todas as etapas do CI são executadas com sucesso.
 
-## Tecnologias utilizadas
+## Como executar o projeto localmente
 
-- Next.js
-- Node.js
-- GitHub Actions
-- GitHub Pages
+Para rodar o projeto em ambiente local, siga os passos abaixo:
+
+```bash
+# Clone o repositório
+git clone https://github.com/Arcano5/meu-projeto-ci.git
+
+# Acesse o diretório do projeto
+cd meu-projeto-ci
+
+# Instale as dependências
+npm install
+
+# Inicie o servidor de desenvolvimento
+npm run dev
